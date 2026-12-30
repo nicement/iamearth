@@ -1,0 +1,7 @@
+node_modules
+dist
+.firebase
+*.log
+.playwright-mcp
+.env*
+.DS_Store
