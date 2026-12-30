@@ -4,6 +4,10 @@
 
 https://iamearth.web.app
 
+| 달을 찾았어요 | 달 확대 | 달 일기 |
+| --- | --- | --- |
+| <img src="screenshots/1-달을-찾았어요.png" width="240" alt="하늘에서 달을 찾아 오늘은 상현달이라고 알려 주는 화면"> | <img src="screenshots/2-달-확대.png" width="240" alt="달을 크게 확대해 본 화면"> | <img src="screenshots/3-달-일기.png" width="240" alt="달을 찾은 날의 달 모양을 달력에 모은 화면"> |
+
 천체 위치는 기기 안에서 계산하며, 위치와 센서 정보를 밖으로 보내지 않습니다.
 
 ## 실행
